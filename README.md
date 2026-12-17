@@ -1,9 +1,10 @@
 # nellsavedra/homebrew-tap
 
-Homebrew casks for my projects.
+Homebrew packages for my projects.
 
 ```sh
-brew install nellsavedra/tap/httchat
+brew install nellsavedra/tap/httchat      # IRC-like terminal chat over HTTP
+brew install nellsavedra/tap/notesticks   # sticky note that floats over every Mac app
 ```
 
-The release workflow of each project updates its cask, so they are not edited by hand.
+`httchat` is a cask that its release workflow updates, so it is not edited by hand. `notesticks` is a formula: it builds the app from source on your Mac.
