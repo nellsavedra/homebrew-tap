@@ -13,9 +13,11 @@ cask "notesticks" do
   binary "notesticks"
 
   # There is no prebuilt app: this compiles the source on this Mac.
+  # Homebrew keeps it out of the home folder, where Swift has its caches.
   preflight_steps do
     run "note-sticks-{{version}}/scripts/build-app.sh",
-        args:         ["--disable-sandbox"],
+        args:         ["--disable-sandbox", "--cache-path", ".build/cache",
+                       "--config-path", ".build/config", "--security-path", ".build/security"],
         base:         :staged_path,
         print_stdout: true
     remove "note-sticks-{{version}}/.build", recursive: true
