@@ -1,6 +1,6 @@
 cask "notesticks" do
-  version "0.1.4"
-  sha256 "27a1540898507334a3f1af37dd3c22c80eebc9e6519d675801072d15485012d7"
+  version "0.1.5"
+  sha256 "b582ddda8c735ec0d99d0ef3eb64e398950a5cb542aa5856dc3281f7c59ba409"
 
   url "https://github.com/nellsavedra/note-sticks/archive/refs/tags/v#{version}.tar.gz"
   name "NoteSticks"
